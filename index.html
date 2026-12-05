@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOUDER | Events worth leaving the house for</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Michroma&family=Playfair+Display:ital,wght@0,600;0,800;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+  <div class="loader" id="loader">
+    <div class="loader-panel panel-top"></div>
+    <div class="loader-panel panel-bottom"></div>
+    <div class="loader-content">
+      <div class="loader-word" id="loaderWord">
+        <span>L</span><span>O</span><span>U</span><span>D</span><span>E</span><span>R</span>
+      </div>
+      <div class="loader-line"><span id="loaderFill"></span></div>
+      <div class="loader-meta">
+        <span>Tuning the speakers</span>
+        <b id="loaderCount">000</b>
+      </div>
+    </div>
+  </div>
+
+  <div class="bg-gradient"></div>
+  <div class="bg-grain"></div>
+  <div class="cursor" id="cursor"><span id="cursorText"></span></div>
+
+  <input type="checkbox" id="navToggle" hidden>
+
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#top" class="logo">LOUDER<sup>&reg;</sup></a>
+      <nav class="nav">
+        <a href="#events" data-hover>Events</a>
+        <a href="#story" data-hover>Story</a>
+        <a href="#host" data-hover>Host</a>
+        <a href="#about" data-hover>About</a>
+      </nav>
+      <div class="header-right">
+        <button class="tickets-btn" id="ticketsOpen" data-hover>
+          <svg viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M14 6v12" stroke-dasharray="2 2"/></svg>
+          <span>My tickets</span>
+          <b id="ticketCount">0</b>
+        </button>
+        <label for="navToggle" class="burger" aria-label="Menu"><span></span><span></span></label>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <div class="beams">
+        <span class="beam beam-one"></span>
+        <span class="beam beam-two"></span>
+        <span class="beam beam-three"></span>
+      </div>
+
+      <div class="hero-top">
+        <span class="mono">Season 05 · Winter 2026</span>
+        <span class="mono">Tashkent · Samarkand · Bukhara</span>
+      </div>
+
+      <div class="hero-stage" id="heroStage">
+        <h1 class="hero-word" id="heroWord" data-depth="-14">
+          <span>E</span><span>V</span><span>E</span><span>N</span><span>T</span><span>S</span>
+        </h1>
+
+        <div class="mic" id="mic" data-depth="26">
+          <svg viewBox="0 0 300 720">
+            <defs>
+              <linearGradient id="grilleMetal" x1="0" x2="1">
+                <stop offset="0" stop-color="#5d5a66"/>
+                <stop offset="0.35" stop-color="#f1eef6"/>
+                <stop offset="0.55" stop-color="#b9b5c4"/>
+                <stop offset="1" stop-color="#3d3a45"/>
+              </linearGradient>
+              <linearGradient id="bodyMetal" x1="0" x2="1">
+                <stop offset="0" stop-color="#121016"/>
+                <stop offset="0.4" stop-color="#4b4754"/>
+                <stop offset="0.6" stop-color="#232029"/>
+                <stop offset="1" stop-color="#08070a"/>
+              </linearGradient>
+              <linearGradient id="ringMetal" x1="0" x2="1">
+                <stop offset="0" stop-color="#7a3a10"/>
+                <stop offset="0.45" stop-color="#ffb072"/>
+                <stop offset="1" stop-color="#7a3a10"/>
+              </linearGradient>
+              <pattern id="mesh" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <path d="M0 0h10M0 0v10" stroke="#2a2730" stroke-width="1.4" opacity="0.55"/>
+              </pattern>
+              <clipPath id="grilleClip">
+                <path d="M60 170C60 80 100 30 150 30s90 50 90 140v70H60z"/>
+              </clipPath>
+            </defs>
+            <path d="M60 170C60 80 100 30 150 30s90 50 90 140v70H60z" fill="url(#grilleMetal)"/>
+            <rect x="40" y="20" width="220" height="230" fill="url(#mesh)" clip-path="url(#grilleClip)"/>
+            <path d="M95 60c18-18 40-22 58-20" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.7"/>
+            <rect x="52" y="236" width="196" height="34" rx="10" fill="url(#ringMetal)"/>
+            <rect x="52" y="246" width="196" height="4" fill="#ffd2ad" opacity="0.6"/>
+            <path d="M62 270h176l-30 330c-2 22-18 36-58 36s-56-14-58-36z" fill="url(#bodyMetal)"/>
+            <path d="M120 300l-18 290" stroke="#8d8898" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+            <rect x="126" y="350" width="48" height="22" rx="6" fill="#ff6a1a"/>
+            <circle cx="150" cy="361" r="5" fill="#2a0f02"/>
+            <path d="M118 636h64l-8 60c-1 10-10 16-24 16s-23-6-24-16z" fill="#0b0a0e"/>
+          </svg>
+        </div>
+
+        <div class="hero-sticker sticker-live" data-depth="34">
+          <svg class="spin-text" viewBox="0 0 200 200">
+            <defs><path id="stickerPath" d="M100,100 m-70,0 a70,70 0 1,1 140,0 a70,70 0 1,1 -140,0"/></defs>
+            <text><textPath href="#stickerPath">live · loud · local · live · loud · local ·</textPath></text>
+          </svg>
+          <b>12</b>
+          <small>events<br>this month</small>
+        </div>
+
+        <div class="hero-sticker sticker-next" data-depth="40" id="nextSticker">
+          <span class="mono">Next up</span>
+          <b id="nextName">Blue Note Evenings</b>
+          <div class="mini-count"><span id="nextWhen">In 4 days</span></div>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <p class="hero-lead">Concerts, festivals, late nights and big ideas. Find what is on, grab a ticket in two clicks, or put your own event on the map.</p>
+        <div class="hero-actions">
+          <a href="#events" class="btn btn-solid" data-hover>Find events
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#host" class="btn btn-outline" data-hover>Host an event</a>
+        </div>
+        <div class="hero-stats">
+          <div><b data-count="48">0</b><span>k tickets sold</span></div>
+          <div><b data-count="320">0</b><span>organisers</span></div>
+          <div><b data-count="3">0</b><span>cities</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="tapes">
+      <div class="tape tape-one">
+        <div class="tape-track">
+          <span>Concerts</span><i></i><span>Festivals</span><i></i><span>Nightlife</span><i></i><span>Talks</span><i></i><span>No queues</span><i></i><span>Instant tickets</span><i></i><span>Concerts</span><i></i><span>Festivals</span><i></i><span>Nightlife</span><i></i><span>Talks</span><i></i><span>No queues</span><i></i><span>Instant tickets</span><i></i>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="events">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="big-title split-title">What's on</h2>
+          <p class="section-side reveal">Every event is checked by our team. Filter by city, type or date and save the ones you like.</p>
+        </div>
+
+        <div class="toolbar reveal">
+          <div class="chips" id="chips">
+            <button class="chip active" data-cat="all" data-hover>All</button>
+            <button class="chip" data-cat="concert" data-hover>Concerts</button>
+            <button class="chip" data-cat="festival" data-hover>Festivals</button>
+            <button class="chip" data-cat="nightlife" data-hover>Nightlife</button>
+            <button class="chip" data-cat="talk" data-hover>Talks</button>
+          </div>
+          <div class="toolbar-row">
+            <label class="search">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+              <input type="text" id="searchInput" placeholder="Search events or venues" autocomplete="off">
+            </label>
+            <div class="select" data-select="city">
+              <button class="select-btn" data-hover><span>City: <b>All</b></span><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+              <div class="select-menu">
+                <button data-value="all" class="active">All</button>
+                <button data-value="Tashkent">Tashkent</button>
+                <button data-value="Samarkand">Samarkand</button>
+                <button data-value="Bukhara">Bukhara</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="result-line">
+          <span id="resultCount">0 events</span>
+        </div>
+
+        <div class="event-grid" id="eventGrid"></div>
+        <div class="empty" id="emptyState" hidden>
+          <b>Nothing here. Yet.</b>
+          <p>Try another filter, or host this event yourself.</p>
+          <a href="#host" class="btn btn-solid" data-hover>Host an event</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section editorial" id="story">
+      <div class="wrap">
+        <div class="issue-bar reveal">
+          <span>LOUDER Journal</span>
+          <span>Issue No. 05</span>
+          <span>Winter 2026</span>
+          <span>6 min read</span>
+        </div>
+        <div class="editorial-grid">
+          <div class="editorial-head reveal">
+            <span class="kicker">Cover story</span>
+            <h2>The night the city <em>forgot</em> to sleep</h2>
+            <p class="byline">Words by the LOUDER team</p>
+          </div>
+          <figure class="editorial-photo reveal">
+            <img src="https://images.unsplash.com/photo-1752496134012-0836f4917b99?auto=format&fit=crop&w=1200&q=80" alt="People at an outdoor concert at sunset" loading="lazy">
+            <figcaption>Fig. 01 — Golden hour, minutes before the first act.</figcaption>
+          </figure>
+          <div class="editorial-text reveal">
+            <p class="dropcap">Nobody planned for the crowd to stay until sunrise. The stage was supposed to go dark at midnight, the buses were booked, the cleaning team was waiting. Then the last band asked for one more song, and four thousand people said yes.</p>
+            <p>We spoke with the organisers, the sound engineer and a few people who danced the whole night about what makes a good event feel like it belongs to everyone in the room. The answers were simple: good sound, short queues and a host who listens.</p>
+            <blockquote>"A good event is when strangers leave as <span>friends.</span>"</blockquote>
+            <p>This season we are doubling the number of open air nights and adding small talks between the sets. Most of them are already on the calendar, and a few still have room for new hosts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="wrap">
+        <div class="roam" id="roam">
+          <div class="roam-line"><span>W</span><span>E</span><i></i><span>B</span><span>R</span><span>I</span><span>N</span><span>G</span></div>
+          <div class="roam-line roam-outline"><span>T</span><span>H</span><span>E</span><i></i><span>C</span><span>R</span><span>O</span><span>W</span><span>D</span></div>
+          <span class="roam-sticker sticker-a">since 2021</span>
+          <span class="roam-sticker sticker-b">no boring nights</span>
+        </div>
+
+        <div class="mask-block reveal">
+          <h2 class="mask-text" id="maskText">TOGETHER</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <b data-count="1200">0</b>
+            <span>events hosted since 2021</span>
+          </div>
+          <div class="about-card reveal">
+            <b data-count="96">0</b>
+            <span>% of guests come back</span>
+          </div>
+          <div class="about-card reveal">
+            <b data-count="2">0</b>
+            <span>clicks to get a ticket</span>
+          </div>
+          <p class="about-text reveal">LOUDER started as a group chat of friends who were tired of missing great nights. Today it helps hundreds of organisers sell tickets, fill rooms and reach people who actually want to come.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section host" id="host">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="big-title split-title">Host it</h2>
+          <p class="section-side reveal">Fill in the form and watch your event card come to life. Publish, and it appears in the list right away.</p>
+        </div>
+
+        <div class="host-layout">
+          <form class="host-form reveal" id="hostForm" novalidate>
+            <label class="field field-wide">
+              <span>Event name</span>
+              <input type="text" id="fTitle" maxlength="40" placeholder="Rooftop Jazz Night">
+              <small class="char-count" id="titleCount">0 / 40</small>
+            </label>
+            <div class="field">
+              <span>Category</span>
+              <div class="select select-form" data-select="fCategory">
+                <button type="button" class="select-btn" data-hover><span><b>Concert</b></span><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+                <div class="select-menu">
+                  <button type="button" data-value="concert" class="active">Concert</button>
+                  <button type="button" data-value="festival">Festival</button>
+                  <button type="button" data-value="nightlife">Nightlife</button>
+                  <button type="button" data-value="talk">Talk</button>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <span>City</span>
+              <div class="select select-form" data-select="fCity">
+                <button type="button" class="select-btn" data-hover><span><b>Tashkent</b></span><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+                <div class="select-menu">
+                  <button type="button" data-value="Tashkent" class="active">Tashkent</button>
+                  <button type="button" data-value="Samarkand">Samarkand</button>
+                  <button type="button" data-value="Bukhara">Bukhara</button>
+                </div>
+              </div>
+            </div>
+            <label class="field">
+              <span>Date</span>
+              <input type="date" id="fDate">
+            </label>
+            <label class="field">
+              <span>Start time</span>
+              <input type="time" id="fTime" value="20:00">
+            </label>
+            <label class="field field-wide">
+              <span>Venue</span>
+              <input type="text" id="fVenue" placeholder="Hall, club or park name">
+            </label>
+            <label class="field field-wide">
+              <span>Ticket price ($)</span>
+              <input type="number" id="fPrice" min="0" max="999" placeholder="25">
+            </label>
+            <div class="form-foot field-wide">
+              <button type="button" class="btn btn-outline" id="resetForm" data-hover>Reset</button>
+              <button type="submit" class="btn btn-solid" data-hover>Publish event
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </form>
+
+          <div class="preview reveal">
+            <span class="mono preview-label"><i></i>Live preview</span>
+            <div id="previewCard"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div>
+        <span class="mono">Get in touch</span>
+        <a href="#host" class="footer-mail" data-hover>hello@louder.events</a>
+      </div>
+      <nav class="footer-nav">
+        <a href="#events" data-hover>Events</a>
+        <a href="#story" data-hover>Story</a>
+        <a href="#host" data-hover>Host</a>
+      </nav>
+    </div>
+    <div class="footer-giant">LOUDER</div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 LOUDER Events</span>
+      <span>Photos from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"><i></i><span></span></div>
+
+  <div class="alert" id="alert">
+    <div class="alert-box">
+      <span class="alert-icon is-success" id="alertIcon"><svg viewBox="0 0 24 24"><path d="M12 8v5M12 16.5v.5"/><circle cx="12" cy="12" r="9.5"/></svg></span>
+      <h3 id="alertTitle"></h3>
+      <p id="alertText"></p>
+      <div class="alert-buttons">
+        <button class="btn btn-solid" id="alertOk" data-hover>Got it</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
